@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>MG SAHU EDUCATION BLOG – تھیلس کا مسئلہ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf6e3;--card:#fffdf5;--ink:#2b2418;--mut:#6b5f4a;--line:#d9c9a3;--acc:#b5651d;--ok:#2e7d32;--bad:#c62828;--hl1:#f4b183;--hl2:#9dc3e6}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a16;--card:#26231d;--ink:#f1e9d6;--mut:#b5a98f;--line:#4a4435;--acc:#e8a259;--ok:#81c784;--bad:#ef9a9a;--hl1:#a8612f;--hl2:#3b6b99}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/2.5 "Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Noto Naskh Arabic",serif;padding:12px;max-width:720px;margin:auto}
+header{text-align:center;direction:ltr;font-family:system-ui,"Segoe UI",sans-serif;line-height:1.6;border-bottom:2px solid var(--acc);padding-bottom:8px;margin-bottom:8px}
+header h1{font-size:1.45rem;margin:4px 0 0;color:var(--acc);letter-spacing:.5px}
+header .ph{font-weight:700;font-size:1.05rem}
+header .q{font-style:italic;color:var(--mut)}
+h2{font-size:1.15rem;text-align:center;margin:8px 0 0;line-height:2.4}
+.sub{text-align:center;color:var(--mut);font-size:.85rem;margin-bottom:10px;line-height:2.4}
+.bar{position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:5;display:flex;gap:6px;align-items:center;flex-wrap:wrap;line-height:1.6}
+.prog{flex:1;min-width:120px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+button{font:inherit;font-size:.8rem;line-height:2;padding:3px 12px;border:1px solid var(--acc);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer}
+button.p{background:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:10px 0}
+.card.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.lbl{font-weight:700;color:var(--acc)}
+.m{direction:ltr;unicode-bidi:isolate;display:inline-block;line-height:2}
+svg{direction:ltr;width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px}
+svg text{fill:var(--ink);font:700 14px sans-serif}
+.tri{fill:none;stroke:var(--ink);stroke-width:2}
+.h{opacity:0;transition:opacity .25s;stroke:none}
+.h.show{opacity:.75}
+.cons{stroke:var(--mut);stroke-dasharray:3 3;fill:none;opacity:0;transition:opacity .25s}
+.cons.show{opacity:1}
+select{font:inherit;font-size:.8rem;line-height:1.8;padding:1px 4px;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
+select.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+select.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 18%,var(--card))}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.5;margin:0 3px;direction:ltr}
+.fr>span:first-child{border-bottom:1.5px solid var(--ink);padding:0 4px}
+.msg{font-weight:700;margin:6px 0;min-height:2em}
+.tip{font-size:.85rem;color:var(--mut)}
+footer{text-align:center;direction:ltr;font-family:system-ui,sans-serif;margin-top:16px;padding-top:8px;border-top:1px solid var(--line);font-size:.85rem;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <h1>MG SAHU EDUCATION BLOG</h1>
+  <div class="ph">📞 9379024799</div>
+  <div class="q">Don't just study hard, study smart.</div>
+</header>
+
+<h2>بنیادی تناسب کا مسئلہ (تھیلس کا مسئلہ)</h2>
+<div class="sub">خالی جگہیں پُر کریں، پھر کسی بھی مرحلے پر ٹیپ کر کے شکل میں دیکھیں</div>
+
+<div class="bar">
+  <div class="prog"><i id="pb"></i></div><span id="sc" class="tip">0/0</span>
+  <button class="p" id="chk">جانچیں ✔</button>
+  <button id="ans">جوابات 👁</button>
+  <button id="rst">دوبارہ ↻</button>
+</div>
+<div class="msg" id="msg"></div>
+
+<svg viewBox="0 0 300 210" role="img" aria-label="Triangle ABC with DE parallel to BC">
+  <polygon id="ADE" class="h" points="150,20 90,105 210,105" fill="var(--hl1)"/>
+  <polygon id="BDE" class="h" points="30,190 90,105 210,105" fill="var(--hl2)"/>
+  <polygon id="CED" class="h" points="270,190 90,105 210,105" fill="var(--hl2)"/>
+  <polygon class="tri" points="150,20 30,190 270,190"/>
+  <line x1="90" y1="105" x2="210" y2="105" stroke="var(--acc)" stroke-width="2.5"/>
+  <g id="c1" class="cons"><line x1="210" y1="105" x2="130" y2="48"/><line x1="90" y1="105" x2="170" y2="48"/></g>
+  <g id="c2" class="cons"><line x1="30" y1="190" x2="210" y2="105"/><line x1="270" y1="190" x2="90" y2="105"/></g>
+  <text x="145" y="14">A</text><text x="14" y="198">B</text><text x="274" y="198">C</text>
+  <text x="70" y="106">D</text><text x="214" y="106">E</text>
+  <g id="mn" style="display:none"><text x="116" y="46">M</text><text x="172" y="46">N</text></g>
+</svg>
+
+<div id="steps"></div>
+<p class="tip">💡 سبز = درست، سرخ = دوبارہ کوشش کریں۔ کر کے سیکھیں!</p>
+<footer>© MG SAHU EDUCATION BLOG · 9379024799</footer>
+
+<script>
+const F=(n,d)=>`<span class="fr"><span>${n}</span><span>${d}</span></span>`;
+const M=x=>`<span class="m">${x}</span>`;
+// blanks: id -> [correct, ...distractors]
+const B={
+ s1:["ضلع","زاویہ","راس"],
+ s2:["متوازی","عمود","وسطانیہ"],
+ s3:["ایک ہی تناسب میں","برابر حصوں میں","قائمہ زاویے پر"],
+ g1:["DE ∥ BC","DE ⊥ BC","AD ∥ BC"],
+ p1:["AD/BD","AD/AB","BD/CE"],
+ p2:["AE/CE","AE/AC","CD/BE"],
+ c1:["AD","BD","BC"],
+ c2:["AE","CE","DE"],
+ c3:["BE","BN","AM"],
+ c4:["CD","CM","AN"],
+ a1:["EM","DN","AD"],
+ b1:["DN","EM","BC"],
+ a1x:["EM","DN","AD"],
+ b1x:["DN","EM","BC"],
+ a2:["AD/BD","AB/BD","AD/AB"],
+ b2:["AE/CE","AE/AC","AC/CE"],
+ r1:["DE","BC","AB"],
+ r2:["ایک ہی قاعدہ","ایک ہی اونچائی","ایک ہی زاویہ"],
+ r3:["متوازی خطوط","عمودی خطوط","وتروں"],
+ f1:["AD/BD","AD/AB","BD/AD"],
+ f2:["AE/CE","AE/AC","CE/AE"]
+};
+const S=[
+ {t:"بیان",hl:[],c:[],h:`مثلث کے کسی بھی ایک [[s1]] کے [[s2]] کھینچی گئی لکیر باقی دو اضلاع کو [[s3]] تقسیم کرتی ہے۔`},
+ {t:"دیا گیا",hl:["ADE"],c:[],h:`مثلث ${M("Δ ABC")} میں ${M("[[g1]]")}`},
+ {t:"ثابت کرنا ہے",hl:[],c:[],h:M("[[p1]] = [[p2]]")},
+ {t:"تعمیر",hl:[],c:["c1","c2","mn"],h:`1) ${M("[[a1]] ⊥ [[c1]]")} اور ${M("[[b1]] ⊥ [[c2]]")} کھینچیں۔<br>2) ${M("[[c3]]")} اور ${M("[[c4]]")} کو ملائیں۔`},
+ {t:"ثبوت (1)",hl:["ADE","BDE"],c:["c1","c2","mn"],h:`${M("Δ ADE")} اور ${M("Δ BDE")} میں،<br>رقبوں کا تناسب = ${M(F("½ × AD × [[a1x]]","½ × BD × [[a1x]]")+" = [[a2]] ……… 1")}`},
+ {t:"ثبوت (2)",hl:["ADE","CED"],c:["c1","c2","mn"],h:`${M("Δ AED")} اور ${M("Δ CED")} میں،<br>رقبوں کا تناسب = ${M(F("½ × AE × [[b1x]]","½ × CE × [[b1x]]")+" = [[b2]] ……… 2")}`},
+ {t:"نتیجہ",hl:["BDE","CED"],c:["c2"],h:`${M("Δ BDE")} کا رقبہ = ${M("Δ CED")} کا رقبہ (کیونکہ یہ [[r2]] ${M("[[r1]]")} پر اور ایک جوڑے [[r3]] کے درمیان ہیں)۔<br>1 اور 2 سے: ${M("[[f1]] = [[f2]] ∎")}`}
+];
+const sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const root=document.getElementById('steps');
+S.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='card';
+  d.innerHTML=`<span class="lbl">${s.t} :</span> `+s.h.replace(/\[\[(\w+)\]\]/g,(_,k)=>{
+    const o=sh(B[k]);
+    return `<select data-k="${k}"><option value="">—</option>${o.map(x=>`<option>${x}</option>`).join('')}</select>`;
+  });
+  d.onclick=()=>focus(i);
+  root.appendChild(d);
+});
+function focus(i){
+  document.querySelectorAll('.card').forEach((c,j)=>c.classList.toggle('on',i===j));
+  ['ADE','BDE','CED'].forEach(id=>document.getElementById(id).classList.toggle('show',S[i].hl.includes(id)));
+  ['c1','c2'].forEach(id=>document.getElementById(id).classList.toggle('show',S[i].c.includes(id)));
+  document.getElementById('mn').style.display=S[i].c.includes('mn')?'':'none';
+}
+const sels=()=>[...document.querySelectorAll('select')];
+function update(msg){
+  const ok=sels().filter(s=>s.classList.contains('ok')).length,n=sels().length;
+  pb.style.width=ok/n*100+'%';sc.textContent=ok+'/'+n;
+  document.getElementById('msg').textContent=msg||'';
+}
+chk.onclick=()=>{
+  let empty=0;
+  sels().forEach(s=>{
+    s.classList.remove('ok','bad');
+    if(!s.value){empty++;return}
+    s.classList.add(s.value===B[s.dataset.k][0]?'ok':'bad');
+  });
+  const ok=sels().filter(s=>s.classList.contains('ok')).length;
+  update(ok===sels().length?'🎉 شاندار! مسئلہ مکمل طور پر ثابت ہو گیا۔':
+         empty?`ابھی ${empty} خالی جگہیں باقی ہیں۔ انہیں پُر کریں۔`:'سرخ والوں کو دوبارہ آزمائیں۔');
+};
+ans.onclick=()=>{sels().forEach(s=>{s.value=B[s.dataset.k][0];s.classList.remove('bad');s.classList.add('ok')});update('مکمل ثبوت دکھایا گیا ہے – اب "دوبارہ" دبائیں اور خود کوشش کریں۔')};
+rst.onclick=()=>{sels().forEach(s=>{s.value='';s.classList.remove('ok','bad')});update('');focus(0)};
+document.addEventListener('change',e=>{if(e.target.tagName==='SELECT'){const c=e.target.closest('.card');focus([...root.children].indexOf(c))}});
+update();focus(0);
+</script>
+</body>
+</html>
